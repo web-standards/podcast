@@ -8,7 +8,7 @@
 - [React Amsterdam в Амстердаме 10–12 апреля](https://react.amsterdam/)
 - 15% скидка на React Amsterdam — WSD_RA_15
 - [Патреон «Веб-стандартов»](https://www.patreon.com/webstandards_ru)
-- Розыгрыш билета среди патронов — wst@web-standards.ru
+- Розыгрыш билета среди патронов — <wst@web-standards.ru>
 
 ## Npm для энтерпрайза
 

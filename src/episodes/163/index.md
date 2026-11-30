@@ -2,7 +2,7 @@
 
 - [SPB Frontend в Питере 5 марта](https://spb-frontend-events.timepad.ru/event/908651)
 - [React Russia Meetup #1 в Питере 16 марта](https://reactrussia.timepad.ru/event/894987/)
-- Розыгрыш билетов среди патронов — wst@web-standards.ru
+- Розыгрыш билетов среди патронов — <wst@web-standards.ru>
 - [React Amsterdam 12 апреля](https://react.amsterdam/)
 - [React Finland 24–26 апреля](https://react-finland.fi/)
 - [ChernivtsiJS 2019 в Черновцах 22 июня](https://chernivtsi.js.org/)

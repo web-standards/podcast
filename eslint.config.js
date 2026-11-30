@@ -21,6 +21,7 @@ export default defineConfig([
 		plugins: {
 			markdown
 		},
+		language: "markdown/gfm",
 		extends: ["markdown/recommended"],
 		rules: {
 			"markdown/no-html": "error",

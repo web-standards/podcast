@@ -11,7 +11,7 @@
 - [WSD в Москве 12–13 апреля](https://wsd.events/2019/04/13/)
 - [DUMP в Екатеринбурге 19–20 апреля](https://dump-ekb.ru/frontend)
 - [KharkivCSS в Харькове 20 апреля](http://kharkivcss.org/)
-- KharkivCSS на wst@web-standards.ru до 22 марта
+- KharkivCSS на <wst@web-standards.ru> до 22 марта
 - [HolyJS в Питере 24–25 мая](https://holyjs-piter.ru/)
 
 ## Chrome 73

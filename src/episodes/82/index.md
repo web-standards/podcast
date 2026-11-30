@@ -3,12 +3,12 @@
 - [LvivJS во Львове 26 августа](http://lvivjs.org.ua/)
 - [DevFest Siberia в Новосибирске 23—24 сентября](https://gdg-siberia.com/ru/schedule/)
 - [Форма для докладов на pitercss_meetup](https://docs.google.com/forms/d/e/1FAIpQLSe54sCg3DjMM-nfM7MYzDv-hkzjvuILBtNZFTyz4TzuKYia6A/viewform)
-- Почта для докладов hi@pitercss.com
+- Почта для докладов <hi@pitercss.com>
 - [Moscow_css в Москве 7 сентября](https://moscowcss.timepad.ru/event/552269/)
-- Почта для докладов hi@css.moscow
+- Почта для докладов <hi@css.moscow>
 - [FrontTalks в Екатеринбурге 16—17 сентября](http://fronttalks.ru/)
 - [WSD в Минске 21 октября](https://wsd.events/)
-- Почта для докладов wst@web-standards.ru
+- Почта для докладов <wst@web-standards.ru>
 
 ## Safari
 

@@ -35,5 +35,5 @@
 
 - [Дмитрий Сазонов в Телеграме](https://t.me/DmitriySazonov)
 - [Дмитрий Сазонов во ВКонтакте](https://vk.com/sazonovdm)
-- Почта для вопросов — dev@chatix.io
+- Почта для вопросов — <dev@chatix.io>
 - Промокод на 500 ₽ — WEBSTANDARDS

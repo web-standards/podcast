@@ -8,7 +8,7 @@
 - [Piter GraphQL Meetup в Питере 24 января](https://wriketeam.timepad.ru/event/877048/)
 - [Мастер-класс по GraphQL в Питере 26 января](https://graphql-course.ru/)
 - Промокод со скидкой: GRAPHQL1500
-- с темой GraphQL на wst@web-standards.ru до 17 января
+- с темой GraphQL на <wst@web-standards.ru> до 17 января
 - [KharkivCSS 4 в Харькове 20 апреля](http://kharkivcss.org/)
 
 ## Перемены на Гитхабе
