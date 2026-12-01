@@ -29,7 +29,7 @@
 		"@eslint/js": "^10.0.1",
 		"@eslint/markdown": "^9.0.0",
 		"editorconfig-checker": "^7.0.0",
-		"eslint": "^10.15.0",
+		"eslint": "^10.16.0",
 		"globals": "^17.14.0",
 		"html-minifier-terser": "^7.2.0",
 		"js-yaml": "^5.5.0",
