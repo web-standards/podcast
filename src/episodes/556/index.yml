@@ -1,0 +1,25 @@
+title: 'Адвент-календари, CSS-миксины, ESLint на Rust, Go в Next.js и text-box-trim'
+
+date: 2026-12-07T09:00
+
+hosts:
+  - Лёша Красиков
+  - Алексей Симоненко
+  - Вадим Макеев
+
+chapters:
+  - time: 00:00:00
+    title: 'Интро'
+  - time: 00:01:31
+    title: 'Адвент-календари'
+  - time: 00:13:36
+    title: 'Красота CSS-миксинов'
+  - time: 00:42:19
+    title: 'Почему не переписать ESLint на Rust'
+  - time: 01:10:35
+    title: 'Роуты на Go в Next.js'
+  - time: 01:26:36
+    title: 'Подрезка текста с text-box-trim'
+
+duration: 01:44:55
+length: 100947559
