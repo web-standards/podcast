@@ -30,7 +30,7 @@
 		"@eslint/markdown": "^9.0.0",
 		"editorconfig-checker": "^7.0.0",
 		"eslint": "^10.16.0",
-		"globals": "^17.14.0",
+		"globals": "^17.15.0",
 		"html-minifier-terser": "^7.2.0",
 		"js-yaml": "^5.5.0",
 		"lint-staged.sh": "^0.6.9",
