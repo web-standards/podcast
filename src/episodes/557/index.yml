@@ -1,0 +1,23 @@
+title: 'Firefox 162, свежий Baseline, Chrome 159 и ИИ как WYSIWYG'
+
+date: 2026-12-14T09:00
+
+hosts:
+  - Никита Дубко
+  - Вадим Макеев
+  - Алексей Симоненко
+
+chapters:
+  - time: 00:00:00
+    title: 'Интро'
+  - time: 00:01:23
+    title: 'Новинки Firefox 162'
+  - time: 00:28:33
+    title: 'Свежий Baseline'
+  - time: 01:06:14
+    title: 'Новинки Chrome 159'
+  - time: 01:33:42
+    title: 'ИИ как WYSIWYG'
+
+duration: 01:55:18
+length: 110915266
