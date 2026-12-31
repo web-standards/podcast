@@ -110,7 +110,7 @@
 		</text>
 		<rect class="path" style="fill: var(--color-red)" x="214" width="786"/>
 		<text x="992" y="6" text-anchor="end">
-			469
+			470
 		</text>
 	</g>
 	<g transform="translate(0 144)">
@@ -119,7 +119,7 @@
 		</text>
 		<rect class="path" style="fill: var(--color-orange)" x="214" width="786"/>
 		<text x="992" y="6" text-anchor="end">
-			278
+			279
 		</text>
 	</g>
 	<g transform="translate(0 208)">
@@ -146,7 +146,7 @@
 		</text>
 		<rect class="path" style="fill: var(--color-cyan)" x="496" width="504"/>
 		<text x="992" y="6" text-anchor="end">
-			252
+			253
 		</text>
 	</g>
 	<g transform="translate(0 400)">
@@ -171,9 +171,9 @@
 		<text class="name" x="192">
 			Полина Гуртовая
 		</text>
-		<rect class="path" style="fill: var(--color-indigo)" x="802" width="186"/>
-		<text x="980" y="6" text-anchor="end">
-			60
+		<rect class="path" style="fill: var(--color-indigo)" x="802" width="198"/>
+		<text x="992" y="6" text-anchor="end">
+			61
 		</text>
 	</g>
 	<g transform="translate(0 592)">
@@ -182,7 +182,7 @@
 		</text>
 		<rect class="path" style="fill: var(--color-magenta)" x="970" width="30"/>
 		<text x="992" y="6" text-anchor="end">
-			11
+			12
 		</text>
 	</g>
 	<!-- / hosts -->
